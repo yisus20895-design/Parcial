@@ -1,0 +1,3 @@
+MOVIES2 = [ "Inception", "Titanic", "Avatar", "Gladiador", "Matrix", "Shrek", "Interstellar", "Coco", "Up", "Joker", "Avengers", "Batman", "Spiderman", "Alien", "Amelie", "E.T. the Extra-Terrestrial", "El Resplandor", "It", "Oppenheimer", "Unforgiven", "Us", "Arrival", "Ex Machina", ]
+MOVIES = [ "Inception", "Titanic", "Avatar", "Gladiador", "Matrix", "Shrek", "Interstellar", "Coco", "Up", "Joker", "Avengers", "Batman", "Spiderman", ] 
+PRODUCTS = [ "Arroz", "Lentejas", "Frijoles", "Aceite", "Sal", "Azucar", "Cafe", "Pasta", "Harina", "Atun", "Sardinas", "Mantequilla", "Queso", "Huevos", "Pan", ]
